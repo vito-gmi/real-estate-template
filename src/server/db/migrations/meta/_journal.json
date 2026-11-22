@@ -43,6 +43,13 @@
       "when": 1795353064515,
       "tag": "0005_property_submissions",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795385827658,
+      "tag": "0006_location_ekatte",
+      "breakpoints": true
     }
   ]
 }

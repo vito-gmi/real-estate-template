@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { emptyListingForm } from '@/features/admin/default-listing';
+import { buildLocationOptions } from '@/features/locations/options';
 import { ListingForm } from '@/features/admin/components/listing-form';
 import type { Locale } from '@/i18n/routing';
 import { adminPath } from '@/lib/routes';
@@ -22,16 +23,16 @@ export default async function NewListingPage({
     getTranslations('admin'),
   ]);
 
-  const firstDistrict = locations.find((node) => node.level === 'district');
+  const firstLocation = buildLocationOptions(locations)[0];
   // A listing must belong to a place; without a taxonomy there is nothing to
   // create against, and an empty select would be a confusing dead end.
-  if (!firstDistrict) notFound();
+  if (!firstLocation) notFound();
 
   return (
     <>
       <h1 className="sr-only">{t('createListing')}</h1>
       <ListingForm
-        defaultValues={emptyListingForm(firstDistrict.id)}
+        defaultValues={emptyListingForm(firstLocation.value)}
         locations={locations}
         features={features}
         adminBasePath={adminPath(locale, 'listings')}

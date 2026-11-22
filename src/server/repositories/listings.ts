@@ -40,6 +40,15 @@ import {
 
 const cityLocation = aliasedTable(locations, 'city_location');
 const districtLocation = aliasedTable(locations, 'district_location');
+/**
+ * A listing's location is a district, or the town itself when the town has
+ * no districts. Only a real district is reported as one, so a listing filed
+ * under Sandanski reads "Sandanski", not "Sandanski, Sandanski".
+ */
+const districtJoin = and(
+  eq(districtLocation.id, listings.locationId),
+  eq(districtLocation.level, 'district'),
+);
 
 /** Columns shared by every card query. */
 const cardColumns = {
@@ -106,7 +115,7 @@ function cardsFrom(locale: Locale) {
       and(eq(listingTranslations.listingId, listings.id), eq(listingTranslations.locale, locale)),
     )
     .leftJoin(cityLocation, eq(cityLocation.id, listings.cityId))
-    .leftJoin(districtLocation, eq(districtLocation.id, listings.locationId));
+    .leftJoin(districtLocation, districtJoin);
 }
 
 export type SearchResultPage = {
@@ -152,7 +161,7 @@ export async function searchListings(
       and(eq(listingTranslations.listingId, listings.id), eq(listingTranslations.locale, locale)),
     )
     .leftJoin(cityLocation, eq(cityLocation.id, listings.cityId))
-    .leftJoin(districtLocation, eq(districtLocation.id, listings.locationId))
+    .leftJoin(districtLocation, districtJoin)
     .orderBy(...buildOrderBy(filters.sort))) as CardQueryRow[];
 
   const hasMore = rows.length > limit;
@@ -234,7 +243,7 @@ export async function getFacets(
     db.execute<{ value: string; count: number }>(sql`
       select l.slug_bg as value, sum(f.listing_count)::int as count
       from listing_facet_counts f
-      join locations l on l.id = f.location_id
+      join locations l on l.id = f.location_id and l.level = 'district'
       where ${where}
       group by l.slug_bg order by count desc limit 40
     `),
@@ -306,7 +315,7 @@ async function loadListingDetail(
       and(eq(listingTranslations.listingId, listings.id), eq(listingTranslations.locale, locale)),
     )
     .leftJoin(cityLocation, eq(cityLocation.id, listings.cityId))
-    .leftJoin(districtLocation, eq(districtLocation.id, listings.locationId))
+    .leftJoin(districtLocation, districtJoin)
     .where(where)
     .limit(1)) as DetailQueryRow[];
 
