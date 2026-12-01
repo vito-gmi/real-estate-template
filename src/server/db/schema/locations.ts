@@ -15,6 +15,8 @@ import { locationLevelEnum } from './enums';
 
 /**
  * A self-referencing hierarchy: country → region (oblast) → city → district.
+ * "City" means any town or village; a listing is filed under a district, or
+ * directly under the town when it has no districts.
  *
  * Slugs are stored per locale so `/bg/prodazhba/sofia/lozenets` and
  * `/en/for-sale/sofia/lozenets` are both first-class, indexable URLs.
@@ -38,6 +40,13 @@ export const locations = pgTable(
     lat: doublePrecision('lat'),
     lng: doublePrecision('lng'),
 
+    /**
+     * Official code from the national register (EKATTE) for places imported
+     * from it. Lets the import recognise a town that is already here, so it
+     * can be re-run safely after the register changes.
+     */
+    ekatte: text('ekatte'),
+
     sortOrder: integer('sort_order').notNull().default(0),
     isActive: boolean('is_active').notNull().default(true),
 
@@ -55,6 +64,7 @@ export const locations = pgTable(
       sql`coalesce(${table.parentId}, '00000000-0000-0000-0000-000000000000'::uuid)`,
       table.slugEn,
     ),
+    uniqueIndex('locations_ekatte_key').on(table.ekatte).where(sql`${table.ekatte} is not null`),
     index('locations_level_idx').on(table.level, table.sortOrder),
     index('locations_parent_idx').on(table.parentId),
   ],

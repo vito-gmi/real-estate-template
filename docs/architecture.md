@@ -36,6 +36,10 @@ src/
 
 `src/server/cache.ts` tags every public read. Publishing a listing calls `revalidateTag('listings')` with immediate expiry so the agent sees the change on the next request, while the previous HTML remains on the CDN if the origin is down.
 
+## Locations
+
+`locations` is a self-referencing tree: country → province → town or village → district (see [locations.md](locations.md)). A listing's `location_id` is a district, or the town itself when it has none; `city_id` and `region_id` are copied down on save so search filters never walk the tree. Place names are read through a join that only reports a district when the location really is one.
+
 ## Runtime settings
 
 `app_settings` holds switches staff change from **Admin → Settings** without a redeploy (currently: property submissions on/off, minimum photos, owner emails). Values are validated by a Zod schema with defaults, read through a cache tagged `settings`, and saving revalidates that tag.

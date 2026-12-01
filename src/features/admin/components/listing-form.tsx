@@ -22,6 +22,7 @@ import { Switch } from '@/components/ui/switch';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import type { Locale } from '@/i18n/routing';
 import { formatPrice } from '@/lib/format';
+import { buildLocationOptions, focusFor } from '@/features/locations/options';
 import type { FeatureOption } from '@/server/repositories/features';
 import type { LocationNode } from '@/server/repositories/locations';
 import {
@@ -100,9 +101,11 @@ export function ListingForm({
   const update = useAction(updateListing, onSaved);
   const action = isEditing ? update : create;
 
-  const districts = locations.filter((node) => node.level === 'district');
-  const cities = locations.filter((node) => node.level === 'city');
-  const cityNameById = new Map(cities.map((city) => [city.id, city.name]));
+  // Towns and their districts; a town without districts can be chosen itself.
+  const locationOptions = buildLocationOptions(locations);
+  const locationId = useWatch({ control: form.control, name: 'locationId' });
+  // Choosing a place recentres the map on it.
+  const mapFocus = focusFor(locationOptions, locationId);
 
   const errors = form.formState.errors;
   const errorFor = (name: FieldPath<ListingFormInput>) => {
@@ -267,10 +270,7 @@ export function ListingForm({
                 name="locationId"
                 label={tField('location')}
                 error={errorFor('locationId')}
-                options={districts.map((district) => ({
-                  value: district.id,
-                  label: `${cityNameById.get(district.parentId ?? '') ?? ''} — ${district.name}`,
-                }))}
+                options={locationOptions}
               />
               <Field label={t('fields.address')} htmlFor="address">
                 <Input id="address" {...form.register('address')} />
@@ -323,6 +323,7 @@ export function ListingForm({
                       <MapPicker
                         lat={toNumber(latField.value)}
                         lng={toNumber(lngField.value)}
+                        focus={mapFocus}
                         onChange={(position) => {
                           latField.onChange(position.lat);
                           lngField.onChange(position.lng);

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft, ExternalLink, Mail, Phone } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import { Badge } from '@/components/ui/badge';
+import { buildLocationOptions } from '@/features/locations/options';
 import { SubmissionReview } from '@/features/submissions/components/submission-review';
 import { submissionTone } from '@/features/submissions/status-tone';
 import type { Locale } from '@/i18n/routing';
@@ -46,15 +47,8 @@ export default async function SubmissionReviewPage({
       submission.listingId ? getListingSummary(submission.listingId, locale) : null,
     ]);
 
-  // Listings are filed under a district; cities without districts are offered too.
-  const cities = tree.filter((node) => node.level === 'city');
-  const districts = tree.filter((node) => node.level === 'district');
-  const locationOptions = cities.flatMap((city) => {
-    const children = districts.filter((district) => district.parentId === city.id);
-    return children.length > 0
-      ? children.map((district) => ({ value: district.id, label: `${city.name} — ${district.name}` }))
-      : [{ value: city.id, label: city.name }];
-  });
+  // The same choices as the listing editor: every town, then its districts.
+  const locationOptions = buildLocationOptions(tree).map(({ value, label }) => ({ value, label }));
   const defaultLocationId =
     submission.locationId && locationOptions.some((option) => option.value === submission.locationId)
       ? submission.locationId

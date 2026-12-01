@@ -1,0 +1,2806 @@
+{
+  "source": {
+    "towns": "National Statistical Institute of Bulgaria, EKATTE register (https://www.nsi.bg/nrnm/)",
+    "townsAsOf": "15/05/2026",
+    "coordinates": "Wikidata (CC0), P625 matched on EKATTE code P3990",
+    "generatedBy": "scripts/build-bulgaria-towns.mjs"
+  },
+  "regions": [
+    {
+      "code": "BLG",
+      "nameBg": "Благоевград",
+      "nameEn": "Blagoevgrad",
+      "slug": "blagoevgrad",
+      "lat": 42.01194,
+      "lng": 23.08972
+    },
+    {
+      "code": "BGS",
+      "nameBg": "Бургас",
+      "nameEn": "Burgas",
+      "slug": "burgas",
+      "lat": 42.50297,
+      "lng": 27.47018
+    },
+    {
+      "code": "VAR",
+      "nameBg": "Варна",
+      "nameEn": "Varna",
+      "slug": "varna",
+      "lat": 43.21138,
+      "lng": 27.91108
+    },
+    {
+      "code": "VTR",
+      "nameBg": "Велико Търново",
+      "nameEn": "Veliko Tarnovo",
+      "slug": "veliko-tarnovo",
+      "lat": 43.07865,
+      "lng": 25.62829
+    },
+    {
+      "code": "VID",
+      "nameBg": "Видин",
+      "nameEn": "Vidin",
+      "slug": "vidin",
+      "lat": 43.98869,
+      "lng": 22.87406
+    },
+    {
+      "code": "VRC",
+      "nameBg": "Враца",
+      "nameEn": "Vratsa",
+      "slug": "vratsa",
+      "lat": 43.21211,
+      "lng": 23.54441
+    },
+    {
+      "code": "GAB",
+      "nameBg": "Габрово",
+      "nameEn": "Gabrovo",
+      "slug": "gabrovo",
+      "lat": 42.87424,
+      "lng": 25.31784
+    },
+    {
+      "code": "DOB",
+      "nameBg": "Добрич",
+      "nameEn": "Dobrich",
+      "slug": "dobrich",
+      "lat": 43.56444,
+      "lng": 27.83261
+    },
+    {
+      "code": "KRZ",
+      "nameBg": "Кърджали",
+      "nameEn": "Kardzhali",
+      "slug": "kardzhali",
+      "lat": 41.64472,
+      "lng": 25.37497
+    },
+    {
+      "code": "KNL",
+      "nameBg": "Кюстендил",
+      "nameEn": "Kyustendil",
+      "slug": "kyustendil",
+      "lat": 42.27967,
+      "lng": 22.68702
+    },
+    {
+      "code": "LOV",
+      "nameBg": "Ловеч",
+      "nameEn": "Lovech",
+      "slug": "lovech",
+      "lat": 43.13478,
+      "lng": 24.71154
+    },
+    {
+      "code": "MON",
+      "nameBg": "Монтана",
+      "nameEn": "Montana",
+      "slug": "montana",
+      "lat": 43.40549,
+      "lng": 23.22424
+    },
+    {
+      "code": "PAZ",
+      "nameBg": "Пазарджик",
+      "nameEn": "Pazardzhik",
+      "slug": "pazardzhik",
+      "lat": 42.19348,
+      "lng": 24.33276
+    },
+    {
+      "code": "PER",
+      "nameBg": "Перник",
+      "nameEn": "Pernik",
+      "slug": "pernik",
+      "lat": 42.59983,
+      "lng": 23.03081
+    },
+    {
+      "code": "PVN",
+      "nameBg": "Плевен",
+      "nameEn": "Pleven",
+      "slug": "pleven",
+      "lat": 43.41319,
+      "lng": 24.61692
+    },
+    {
+      "code": "PDV",
+      "nameBg": "Пловдив",
+      "nameEn": "Plovdiv",
+      "slug": "plovdiv",
+      "lat": 42.14209,
+      "lng": 24.74145
+    },
+    {
+      "code": "RAZ",
+      "nameBg": "Разград",
+      "nameEn": "Razgrad",
+      "slug": "razgrad",
+      "lat": 43.5409,
+      "lng": 26.52882
+    },
+    {
+      "code": "RSE",
+      "nameBg": "Русе",
+      "nameEn": "Ruse",
+      "slug": "ruse",
+      "lat": 43.84453,
+      "lng": 25.95391
+    },
+    {
+      "code": "SLS",
+      "nameBg": "Силистра",
+      "nameEn": "Silistra",
+      "slug": "silistra",
+      "lat": 44.10924,
+      "lng": 27.26538
+    },
+    {
+      "code": "SLV",
+      "nameBg": "Сливен",
+      "nameEn": "Sliven",
+      "slug": "sliven",
+      "lat": 42.67815,
+      "lng": 26.32596
+    },
+    {
+      "code": "SML",
+      "nameBg": "Смолян",
+      "nameEn": "Smolyan",
+      "slug": "smolyan",
+      "lat": 41.57528,
+      "lng": 24.71278
+    },
+    {
+      "code": "SFO",
+      "nameBg": "Софийска област",
+      "nameEn": "Sofia Province",
+      "slug": "sofiyska-oblast",
+      "lat": 42.69789,
+      "lng": 23.32173
+    },
+    {
+      "code": "SOF",
+      "nameBg": "София-град",
+      "nameEn": "Sofia City",
+      "slug": "sofia-grad",
+      "lat": 42.69789,
+      "lng": 23.32173
+    },
+    {
+      "code": "SZR",
+      "nameBg": "Стара Загора",
+      "nameEn": "Stara Zagora",
+      "slug": "stara-zagora",
+      "lat": 42.42567,
+      "lng": 25.6346
+    },
+    {
+      "code": "TGV",
+      "nameBg": "Търговище",
+      "nameEn": "Targovishte",
+      "slug": "targovishte",
+      "lat": 43.24145,
+      "lng": 26.57186
+    },
+    {
+      "code": "HKV",
+      "nameBg": "Хасково",
+      "nameEn": "Haskovo",
+      "slug": "haskovo",
+      "lat": 41.93465,
+      "lng": 25.55556
+    },
+    {
+      "code": "SHU",
+      "nameBg": "Шумен",
+      "nameEn": "Shumen",
+      "slug": "shumen",
+      "lat": 43.27459,
+      "lng": 26.93486
+    },
+    {
+      "code": "JAM",
+      "nameBg": "Ямбол",
+      "nameEn": "Yambol",
+      "slug": "yambol",
+      "lat": 42.48242,
+      "lng": 26.50375
+    }
+  ],
+  "towns": [
+    {
+      "ekatte": "00151",
+      "nameBg": "Айтос",
+      "nameEn": "Aytos",
+      "region": "BGS",
+      "municipalityBg": "Айтос",
+      "slug": "aytos",
+      "lat": 42.69896,
+      "lng": 27.24897
+    },
+    {
+      "ekatte": "00833",
+      "nameBg": "Ахелой",
+      "nameEn": "Aheloy",
+      "region": "BGS",
+      "municipalityBg": "Поморие",
+      "slug": "aheloy",
+      "lat": 42.6457,
+      "lng": 27.6495
+    },
+    {
+      "ekatte": "00878",
+      "nameBg": "Ахтопол",
+      "nameEn": "Ahtopol",
+      "region": "BGS",
+      "municipalityBg": "Царево",
+      "slug": "ahtopol",
+      "lat": 42.09966,
+      "lng": 27.94161
+    },
+    {
+      "ekatte": "07079",
+      "nameBg": "Бургас",
+      "nameEn": "Burgas",
+      "region": "BGS",
+      "municipalityBg": "Бургас",
+      "slug": "burgas",
+      "lat": 42.50297,
+      "lng": 27.47018
+    },
+    {
+      "ekatte": "07332",
+      "nameBg": "Българово",
+      "nameEn": "Balgarovo",
+      "region": "BGS",
+      "municipalityBg": "Бургас",
+      "slug": "balgarovo",
+      "lat": 42.6201,
+      "lng": 27.30589
+    },
+    {
+      "ekatte": "35033",
+      "nameBg": "Каблешково",
+      "nameEn": "Kableshkovo",
+      "region": "BGS",
+      "municipalityBg": "Поморие",
+      "slug": "kableshkovo",
+      "lat": 42.66011,
+      "lng": 27.56802
+    },
+    {
+      "ekatte": "35883",
+      "nameBg": "Камено",
+      "nameEn": "Kameno",
+      "region": "BGS",
+      "municipalityBg": "Камено",
+      "slug": "kameno",
+      "lat": 42.56979,
+      "lng": 27.29067
+    },
+    {
+      "ekatte": "36525",
+      "nameBg": "Карнобат",
+      "nameEn": "Karnobat",
+      "region": "BGS",
+      "municipalityBg": "Карнобат",
+      "slug": "karnobat",
+      "lat": 42.65133,
+      "lng": 26.98554
+    },
+    {
+      "ekatte": "37023",
+      "nameBg": "Китен",
+      "nameEn": "Kiten",
+      "region": "BGS",
+      "municipalityBg": "Приморско",
+      "slug": "kiten",
+      "lat": 42.23468,
+      "lng": 27.77423
+    },
+    {
+      "ekatte": "46663",
+      "nameBg": "Малко Търново",
+      "nameEn": "Malko Tarnovo",
+      "region": "BGS",
+      "municipalityBg": "Малко Търново",
+      "slug": "malko-tarnovo",
+      "lat": 41.9806,
+      "lng": 27.52427
+    },
+    {
+      "ekatte": "51500",
+      "nameBg": "Несебър",
+      "nameEn": "Nesebar",
+      "region": "BGS",
+      "municipalityBg": "Несебър",
+      "slug": "nesebar",
+      "lat": 42.65951,
+      "lng": 27.72472
+    },
+    {
+      "ekatte": "53045",
+      "nameBg": "Обзор",
+      "nameEn": "Obzor",
+      "region": "BGS",
+      "municipalityBg": "Несебър",
+      "slug": "obzor",
+      "lat": 42.81909,
+      "lng": 27.88112
+    },
+    {
+      "ekatte": "57491",
+      "nameBg": "Поморие",
+      "nameEn": "Pomorie",
+      "region": "BGS",
+      "municipalityBg": "Поморие",
+      "slug": "pomorie",
+      "lat": 42.55691,
+      "lng": 27.64055
+    },
+    {
+      "ekatte": "58356",
+      "nameBg": "Приморско",
+      "nameEn": "Primorsko",
+      "region": "BGS",
+      "municipalityBg": "Приморско",
+      "slug": "primorsko",
+      "lat": 42.26684,
+      "lng": 27.75753
+    },
+    {
+      "ekatte": "11538",
+      "nameBg": "Свети Влас",
+      "nameEn": "Sveti Vlas",
+      "region": "BGS",
+      "municipalityBg": "Несебър",
+      "slug": "sveti-vlas",
+      "lat": 42.7138,
+      "lng": 27.7577
+    },
+    {
+      "ekatte": "67800",
+      "nameBg": "Созопол",
+      "nameEn": "Sozopol",
+      "region": "BGS",
+      "municipalityBg": "Созопол",
+      "slug": "sozopol",
+      "lat": 42.41872,
+      "lng": 27.69432
+    },
+    {
+      "ekatte": "17974",
+      "nameBg": "Средец",
+      "nameEn": "Sredets",
+      "region": "BGS",
+      "municipalityBg": "Средец",
+      "slug": "sredets",
+      "lat": 42.34623,
+      "lng": 27.18031
+    },
+    {
+      "ekatte": "70247",
+      "nameBg": "Сунгурларе",
+      "nameEn": "Sungurlare",
+      "region": "BGS",
+      "municipalityBg": "Сунгурларе",
+      "slug": "sungurlare",
+      "lat": 42.76281,
+      "lng": 26.77347
+    },
+    {
+      "ekatte": "48619",
+      "nameBg": "Царево",
+      "nameEn": "Tsarevo",
+      "region": "BGS",
+      "municipalityBg": "Царево",
+      "slug": "tsarevo",
+      "lat": 42.17017,
+      "lng": 27.84834
+    },
+    {
+      "ekatte": "81178",
+      "nameBg": "Черноморец",
+      "nameEn": "Chernomorets",
+      "region": "BGS",
+      "municipalityBg": "Созопол",
+      "slug": "chernomorets",
+      "lat": 42.44437,
+      "lng": 27.6387
+    },
+    {
+      "ekatte": "02676",
+      "nameBg": "Банско",
+      "nameEn": "Bansko",
+      "region": "BLG",
+      "municipalityBg": "Банско",
+      "slug": "bansko",
+      "lat": 41.83847,
+      "lng": 23.4888
+    },
+    {
+      "ekatte": "03504",
+      "nameBg": "Белица",
+      "nameEn": "Belitsa",
+      "region": "BLG",
+      "municipalityBg": "Белица",
+      "slug": "belitsa",
+      "lat": 41.94785,
+      "lng": 23.56288
+    },
+    {
+      "ekatte": "04279",
+      "nameBg": "Благоевград",
+      "nameEn": "Blagoevgrad",
+      "region": "BLG",
+      "municipalityBg": "Благоевград",
+      "slug": "blagoevgrad",
+      "lat": 42.01194,
+      "lng": 23.08972
+    },
+    {
+      "ekatte": "17395",
+      "nameBg": "Гоце Делчев",
+      "nameEn": "Gotse Delchev",
+      "region": "BLG",
+      "municipalityBg": "Гоце Делчев",
+      "slug": "gotse-delchev",
+      "lat": 41.57368,
+      "lng": 23.72908
+    },
+    {
+      "ekatte": "21498",
+      "nameBg": "Добринище",
+      "nameEn": "Dobrinishte",
+      "region": "BLG",
+      "municipalityBg": "Банско",
+      "slug": "dobrinishte",
+      "lat": 41.821,
+      "lng": 23.56345
+    },
+    {
+      "ekatte": "14492",
+      "nameBg": "Кресна",
+      "nameEn": "Kresna",
+      "region": "BLG",
+      "municipalityBg": "Кресна",
+      "slug": "kresna",
+      "lat": 41.72017,
+      "lng": 23.16075
+    },
+    {
+      "ekatte": "47754",
+      "nameBg": "Мелник",
+      "nameEn": "Melnik",
+      "region": "BLG",
+      "municipalityBg": "Сандански",
+      "slug": "melnik",
+      "lat": 41.52279,
+      "lng": 23.39105
+    },
+    {
+      "ekatte": "56126",
+      "nameBg": "Петрич",
+      "nameEn": "Petrich",
+      "region": "BLG",
+      "municipalityBg": "Петрич",
+      "slug": "petrich",
+      "lat": 41.39813,
+      "lng": 23.20686
+    },
+    {
+      "ekatte": "61813",
+      "nameBg": "Разлог",
+      "nameEn": "Razlog",
+      "region": "BLG",
+      "municipalityBg": "Разлог",
+      "slug": "razlog",
+      "lat": 41.88652,
+      "lng": 23.46803
+    },
+    {
+      "ekatte": "65334",
+      "nameBg": "Сандански",
+      "nameEn": "Sandanski",
+      "region": "BLG",
+      "municipalityBg": "Сандански",
+      "slug": "sandanski",
+      "lat": 41.5681,
+      "lng": 23.28229
+    },
+    {
+      "ekatte": "66460",
+      "nameBg": "Симитли",
+      "nameEn": "Simitli",
+      "region": "BLG",
+      "municipalityBg": "Симитли",
+      "slug": "simitli",
+      "lat": 41.89143,
+      "lng": 23.11167
+    },
+    {
+      "ekatte": "77058",
+      "nameBg": "Хаджидимово",
+      "nameEn": "Hadzhidimovo",
+      "region": "BLG",
+      "municipalityBg": "Хаджидимово",
+      "slug": "hadzhidimovo",
+      "lat": 41.51551,
+      "lng": 23.8526
+    },
+    {
+      "ekatte": "87338",
+      "nameBg": "Якоруда",
+      "nameEn": "Yakoruda",
+      "region": "BLG",
+      "municipalityBg": "Якоруда",
+      "slug": "yakoruda",
+      "lat": 42.01836,
+      "lng": 23.66931
+    },
+    {
+      "ekatte": "02508",
+      "nameBg": "Балчик",
+      "nameEn": "Balchik",
+      "region": "DOB",
+      "municipalityBg": "Балчик",
+      "slug": "balchik",
+      "lat": 43.41017,
+      "lng": 28.16615
+    },
+    {
+      "ekatte": "14711",
+      "nameBg": "Генерал Тошево",
+      "nameEn": "General Toshevo",
+      "region": "DOB",
+      "municipalityBg": "Генерал Тошево",
+      "slug": "general-toshevo",
+      "lat": 43.70031,
+      "lng": 28.03656
+    },
+    {
+      "ekatte": "72624",
+      "nameBg": "Добрич",
+      "nameEn": "Dobrich",
+      "region": "DOB",
+      "municipalityBg": "Добрич",
+      "slug": "dobrich",
+      "lat": 43.56444,
+      "lng": 27.83261
+    },
+    {
+      "ekatte": "35064",
+      "nameBg": "Каварна",
+      "nameEn": "Kavarna",
+      "region": "DOB",
+      "municipalityBg": "Каварна",
+      "slug": "kavarna",
+      "lat": 43.43604,
+      "lng": 28.33933
+    },
+    {
+      "ekatte": "72271",
+      "nameBg": "Тервел",
+      "nameEn": "Tervel",
+      "region": "DOB",
+      "municipalityBg": "Тервел",
+      "slug": "tervel",
+      "lat": 43.74818,
+      "lng": 27.40782
+    },
+    {
+      "ekatte": "83017",
+      "nameBg": "Шабла",
+      "nameEn": "Shabla",
+      "region": "DOB",
+      "municipalityBg": "Шабла",
+      "slug": "shabla",
+      "lat": 43.53761,
+      "lng": 28.53264
+    },
+    {
+      "ekatte": "14218",
+      "nameBg": "Габрово",
+      "nameEn": "Gabrovo",
+      "region": "GAB",
+      "municipalityBg": "Габрово",
+      "slug": "gabrovo",
+      "lat": 42.87424,
+      "lng": 25.31784
+    },
+    {
+      "ekatte": "23947",
+      "nameBg": "Дряново",
+      "nameEn": "Dryanovo",
+      "region": "GAB",
+      "municipalityBg": "Дряново",
+      "slug": "dryanovo",
+      "lat": 42.97902,
+      "lng": 25.47711
+    },
+    {
+      "ekatte": "56719",
+      "nameBg": "Плачковци",
+      "nameEn": "Plachkovtsi",
+      "region": "GAB",
+      "municipalityBg": "Трявна",
+      "slug": "plachkovtsi",
+      "lat": 42.82548,
+      "lng": 25.48323
+    },
+    {
+      "ekatte": "65927",
+      "nameBg": "Севлиево",
+      "nameEn": "Sevlievo",
+      "region": "GAB",
+      "municipalityBg": "Севлиево",
+      "slug": "sevlievo",
+      "lat": 43.02074,
+      "lng": 25.09447
+    },
+    {
+      "ekatte": "73403",
+      "nameBg": "Трявна",
+      "nameEn": "Tryavna",
+      "region": "GAB",
+      "municipalityBg": "Трявна",
+      "slug": "tryavna",
+      "lat": 42.8661,
+      "lng": 25.49191
+    },
+    {
+      "ekatte": "21052",
+      "nameBg": "Димитровград",
+      "nameEn": "Dimitrovgrad",
+      "region": "HKV",
+      "municipalityBg": "Димитровград",
+      "slug": "dimitrovgrad",
+      "lat": 42.05741,
+      "lng": 25.58617
+    },
+    {
+      "ekatte": "32024",
+      "nameBg": "Ивайловград",
+      "nameEn": "Ivaylovgrad",
+      "region": "HKV",
+      "municipalityBg": "Ивайловград",
+      "slug": "ivaylovgrad",
+      "lat": 41.52712,
+      "lng": 26.12413
+    },
+    {
+      "ekatte": "44570",
+      "nameBg": "Любимец",
+      "nameEn": "Lyubimets",
+      "region": "HKV",
+      "municipalityBg": "Любимец",
+      "slug": "lyubimets",
+      "lat": 41.8445,
+      "lng": 26.08103
+    },
+    {
+      "ekatte": "46084",
+      "nameBg": "Маджарово",
+      "nameEn": "Madzharovo",
+      "region": "HKV",
+      "municipalityBg": "Маджарово",
+      "slug": "madzharovo",
+      "lat": 41.63292,
+      "lng": 25.86065
+    },
+    {
+      "ekatte": "47843",
+      "nameBg": "Меричлери",
+      "nameEn": "Merichleri",
+      "region": "HKV",
+      "municipalityBg": "Димитровград",
+      "slug": "merichleri",
+      "lat": 42.13291,
+      "lng": 25.49925
+    },
+    {
+      "ekatte": "65677",
+      "nameBg": "Свиленград",
+      "nameEn": "Svilengrad",
+      "region": "HKV",
+      "municipalityBg": "Свиленград",
+      "slug": "svilengrad",
+      "lat": 41.76524,
+      "lng": 26.20298
+    },
+    {
+      "ekatte": "47278",
+      "nameBg": "Симеоновград",
+      "nameEn": "Simeonovgrad",
+      "region": "HKV",
+      "municipalityBg": "Симеоновград",
+      "slug": "simeonovgrad",
+      "lat": 42.03236,
+      "lng": 25.83446
+    },
+    {
+      "ekatte": "72761",
+      "nameBg": "Тополовград",
+      "nameEn": "Topolovgrad",
+      "region": "HKV",
+      "municipalityBg": "Тополовград",
+      "slug": "topolovgrad",
+      "lat": 42.0845,
+      "lng": 26.34085
+    },
+    {
+      "ekatte": "77181",
+      "nameBg": "Харманли",
+      "nameEn": "Harmanli",
+      "region": "HKV",
+      "municipalityBg": "Харманли",
+      "slug": "harmanli",
+      "lat": 41.92676,
+      "lng": 25.91012
+    },
+    {
+      "ekatte": "77195",
+      "nameBg": "Хасково",
+      "nameEn": "Haskovo",
+      "region": "HKV",
+      "municipalityBg": "Хасково",
+      "slug": "haskovo",
+      "lat": 41.93465,
+      "lng": 25.55556
+    },
+    {
+      "ekatte": "05284",
+      "nameBg": "Болярово",
+      "nameEn": "Bolyarovo",
+      "region": "JAM",
+      "municipalityBg": "Болярово",
+      "slug": "bolyarovo",
+      "lat": 42.15044,
+      "lng": 26.81152
+    },
+    {
+      "ekatte": "27382",
+      "nameBg": "Елхово",
+      "nameEn": "Elhovo",
+      "region": "JAM",
+      "municipalityBg": "Елхово",
+      "slug": "elhovo",
+      "lat": 42.17202,
+      "lng": 26.5694
+    },
+    {
+      "ekatte": "69660",
+      "nameBg": "Стралджа",
+      "nameEn": "Straldzha",
+      "region": "JAM",
+      "municipalityBg": "Стралджа",
+      "slug": "straldzha",
+      "lat": 42.5974,
+      "lng": 26.69138
+    },
+    {
+      "ekatte": "87374",
+      "nameBg": "Ямбол",
+      "nameEn": "Yambol",
+      "region": "JAM",
+      "municipalityBg": "Ямбол",
+      "slug": "yambol",
+      "lat": 42.48242,
+      "lng": 26.50375
+    },
+    {
+      "ekatte": "04501",
+      "nameBg": "Бобов дол",
+      "nameEn": "Bobov dol",
+      "region": "KNL",
+      "municipalityBg": "Бобов дол",
+      "slug": "bobov-dol",
+      "lat": 42.36378,
+      "lng": 22.99794
+    },
+    {
+      "ekatte": "04532",
+      "nameBg": "Бобошево",
+      "nameEn": "Boboshevo",
+      "region": "KNL",
+      "municipalityBg": "Бобошево",
+      "slug": "boboshevo",
+      "lat": 42.15046,
+      "lng": 23.00202
+    },
+    {
+      "ekatte": "68789",
+      "nameBg": "Дупница",
+      "nameEn": "Dupnitsa",
+      "region": "KNL",
+      "municipalityBg": "Дупница",
+      "slug": "dupnitsa",
+      "lat": 42.26497,
+      "lng": 23.11853
+    },
+    {
+      "ekatte": "39116",
+      "nameBg": "Кочериново",
+      "nameEn": "Kocherinovo",
+      "region": "KNL",
+      "municipalityBg": "Кочериново",
+      "slug": "kocherinovo",
+      "lat": 42.08516,
+      "lng": 23.05655
+    },
+    {
+      "ekatte": "41112",
+      "nameBg": "Кюстендил",
+      "nameEn": "Kyustendil",
+      "region": "KNL",
+      "municipalityBg": "Кюстендил",
+      "slug": "kyustendil",
+      "lat": 42.27967,
+      "lng": 22.68702
+    },
+    {
+      "ekatte": "62671",
+      "nameBg": "Рила",
+      "nameEn": "Rila",
+      "region": "KNL",
+      "municipalityBg": "Рила",
+      "slug": "rila",
+      "lat": 42.12686,
+      "lng": 23.13297
+    },
+    {
+      "ekatte": "65365",
+      "nameBg": "Сапарева баня",
+      "nameEn": "Sapareva banya",
+      "region": "KNL",
+      "municipalityBg": "Сапарева баня",
+      "slug": "sapareva-banya",
+      "lat": 42.28742,
+      "lng": 23.25886
+    },
+    {
+      "ekatte": "00607",
+      "nameBg": "Ардино",
+      "nameEn": "Ardino",
+      "region": "KRZ",
+      "municipalityBg": "Ардино",
+      "slug": "ardino",
+      "lat": 41.58287,
+      "lng": 25.13322
+    },
+    {
+      "ekatte": "20746",
+      "nameBg": "Джебел",
+      "nameEn": "Dzhebel",
+      "region": "KRZ",
+      "municipalityBg": "Джебел",
+      "slug": "dzhebel",
+      "lat": 41.49737,
+      "lng": 25.29985
+    },
+    {
+      "ekatte": "39970",
+      "nameBg": "Крумовград",
+      "nameEn": "Krumovgrad",
+      "region": "KRZ",
+      "municipalityBg": "Крумовград",
+      "slug": "krumovgrad",
+      "lat": 41.4709,
+      "lng": 25.65459
+    },
+    {
+      "ekatte": "40909",
+      "nameBg": "Кърджали",
+      "nameEn": "Kardzhali",
+      "region": "KRZ",
+      "municipalityBg": "Кърджали",
+      "slug": "kardzhali",
+      "lat": 41.64472,
+      "lng": 25.37497
+    },
+    {
+      "ekatte": "48996",
+      "nameBg": "Момчилград",
+      "nameEn": "Momchilgrad",
+      "region": "KRZ",
+      "municipalityBg": "Момчилград",
+      "slug": "momchilgrad",
+      "lat": 41.5297,
+      "lng": 25.40639
+    },
+    {
+      "ekatte": "52218",
+      "nameBg": "Априлци",
+      "nameEn": "Apriltsi",
+      "region": "LOV",
+      "municipalityBg": "Априлци",
+      "slug": "apriltsi",
+      "lat": 42.83988,
+      "lng": 24.91996
+    },
+    {
+      "ekatte": "43476",
+      "nameBg": "Летница",
+      "nameEn": "Letnitsa",
+      "region": "LOV",
+      "municipalityBg": "Летница",
+      "slug": "letnitsa",
+      "lat": 43.31032,
+      "lng": 25.0627
+    },
+    {
+      "ekatte": "43952",
+      "nameBg": "Ловеч",
+      "nameEn": "Lovech",
+      "region": "LOV",
+      "municipalityBg": "Ловеч",
+      "slug": "lovech",
+      "lat": 43.13478,
+      "lng": 24.71154
+    },
+    {
+      "ekatte": "44327",
+      "nameBg": "Луковит",
+      "nameEn": "Lukovit",
+      "region": "LOV",
+      "municipalityBg": "Луковит",
+      "slug": "lukovit",
+      "lat": 43.21019,
+      "lng": 24.16294
+    },
+    {
+      "ekatte": "72343",
+      "nameBg": "Тетевен",
+      "nameEn": "Teteven",
+      "region": "LOV",
+      "municipalityBg": "Тетевен",
+      "slug": "teteven",
+      "lat": 42.91773,
+      "lng": 24.25742
+    },
+    {
+      "ekatte": "73198",
+      "nameBg": "Троян",
+      "nameEn": "Troyan",
+      "region": "LOV",
+      "municipalityBg": "Троян",
+      "slug": "troyan",
+      "lat": 42.89149,
+      "lng": 24.71051
+    },
+    {
+      "ekatte": "75054",
+      "nameBg": "Угърчин",
+      "nameEn": "Ugarchin",
+      "region": "LOV",
+      "municipalityBg": "Угърчин",
+      "slug": "ugarchin",
+      "lat": 43.09669,
+      "lng": 24.41968
+    },
+    {
+      "ekatte": "87014",
+      "nameBg": "Ябланица",
+      "nameEn": "Yablanitsa",
+      "region": "LOV",
+      "municipalityBg": "Ябланица",
+      "slug": "yablanitsa",
+      "lat": 43.03218,
+      "lng": 24.09915
+    },
+    {
+      "ekatte": "03928",
+      "nameBg": "Берковица",
+      "nameEn": "Berkovitsa",
+      "region": "MON",
+      "municipalityBg": "Берковица",
+      "slug": "berkovitsa",
+      "lat": 43.23715,
+      "lng": 23.12509
+    },
+    {
+      "ekatte": "05236",
+      "nameBg": "Бойчиновци",
+      "nameEn": "Boychinovtsi",
+      "region": "MON",
+      "municipalityBg": "Бойчиновци",
+      "slug": "boychinovtsi",
+      "lat": 43.47412,
+      "lng": 23.33627
+    },
+    {
+      "ekatte": "06570",
+      "nameBg": "Брусарци",
+      "nameEn": "Brusartsi",
+      "region": "MON",
+      "municipalityBg": "Брусарци",
+      "slug": "brusartsi",
+      "lat": 43.66253,
+      "lng": 23.06627
+    },
+    {
+      "ekatte": "12543",
+      "nameBg": "Вълчедръм",
+      "nameEn": "Valchedram",
+      "region": "MON",
+      "municipalityBg": "Вълчедръм",
+      "slug": "valchedram",
+      "lat": 43.6961,
+      "lng": 23.44475
+    },
+    {
+      "ekatte": "12961",
+      "nameBg": "Вършец",
+      "nameEn": "Varshets",
+      "region": "MON",
+      "municipalityBg": "Вършец",
+      "slug": "varshets",
+      "lat": 43.19548,
+      "lng": 23.28818
+    },
+    {
+      "ekatte": "44238",
+      "nameBg": "Лом",
+      "nameEn": "Lom",
+      "region": "MON",
+      "municipalityBg": "Лом",
+      "slug": "lom",
+      "lat": 43.8254,
+      "lng": 23.23744
+    },
+    {
+      "ekatte": "48489",
+      "nameBg": "Монтана",
+      "nameEn": "Montana",
+      "region": "MON",
+      "municipalityBg": "Монтана",
+      "slug": "montana",
+      "lat": 43.40549,
+      "lng": 23.22424
+    },
+    {
+      "ekatte": "81390",
+      "nameBg": "Чипровци",
+      "nameEn": "Chiprovtsi",
+      "region": "MON",
+      "municipalityBg": "Чипровци",
+      "slug": "chiprovtsi",
+      "lat": 43.38455,
+      "lng": 22.88248
+    },
+    {
+      "ekatte": "02837",
+      "nameBg": "Батак",
+      "nameEn": "Batak",
+      "region": "PAZ",
+      "municipalityBg": "Батак",
+      "slug": "batak",
+      "lat": 41.94399,
+      "lng": 24.21779
+    },
+    {
+      "ekatte": "03592",
+      "nameBg": "Белово",
+      "nameEn": "Belovo",
+      "region": "PAZ",
+      "municipalityBg": "Белово",
+      "slug": "belovo",
+      "lat": 42.21461,
+      "lng": 24.02012
+    },
+    {
+      "ekatte": "06207",
+      "nameBg": "Брацигово",
+      "nameEn": "Bratsigovo",
+      "region": "PAZ",
+      "municipalityBg": "Брацигово",
+      "slug": "bratsigovo",
+      "lat": 42.02314,
+      "lng": 24.3696
+    },
+    {
+      "ekatte": "10450",
+      "nameBg": "Велинград",
+      "nameEn": "Velingrad",
+      "region": "PAZ",
+      "municipalityBg": "Велинград",
+      "slug": "velingrad",
+      "lat": 42.02756,
+      "lng": 23.99126
+    },
+    {
+      "ekatte": "10820",
+      "nameBg": "Ветрен",
+      "nameEn": "Vetren",
+      "region": "PAZ",
+      "municipalityBg": "Септември",
+      "slug": "vetren",
+      "lat": 42.28034,
+      "lng": 24.04717
+    },
+    {
+      "ekatte": "38844",
+      "nameBg": "Костандово",
+      "nameEn": "Kostandovo",
+      "region": "PAZ",
+      "municipalityBg": "Ракитово",
+      "slug": "kostandovo",
+      "lat": 42.02353,
+      "lng": 24.11301
+    },
+    {
+      "ekatte": "55155",
+      "nameBg": "Пазарджик",
+      "nameEn": "Pazardzhik",
+      "region": "PAZ",
+      "municipalityBg": "Пазарджик",
+      "slug": "pazardzhik",
+      "lat": 42.19348,
+      "lng": 24.33276
+    },
+    {
+      "ekatte": "55302",
+      "nameBg": "Панагюрище",
+      "nameEn": "Panagyurishte",
+      "region": "PAZ",
+      "municipalityBg": "Панагюрище",
+      "slug": "panagyurishte",
+      "lat": 42.50262,
+      "lng": 24.18024
+    },
+    {
+      "ekatte": "56277",
+      "nameBg": "Пещера",
+      "nameEn": "Peshtera",
+      "region": "PAZ",
+      "municipalityBg": "Пещера",
+      "slug": "peshtera",
+      "lat": 42.03398,
+      "lng": 24.30253
+    },
+    {
+      "ekatte": "62004",
+      "nameBg": "Ракитово",
+      "nameEn": "Rakitovo",
+      "region": "PAZ",
+      "municipalityBg": "Ракитово",
+      "slug": "rakitovo",
+      "lat": 41.99058,
+      "lng": 24.09016
+    },
+    {
+      "ekatte": "66264",
+      "nameBg": "Септември",
+      "nameEn": "Septemvri",
+      "region": "PAZ",
+      "municipalityBg": "Септември",
+      "slug": "septemvri",
+      "lat": 42.21644,
+      "lng": 24.12501
+    },
+    {
+      "ekatte": "69835",
+      "nameBg": "Стрелча",
+      "nameEn": "Strelcha",
+      "region": "PAZ",
+      "municipalityBg": "Стрелча",
+      "slug": "strelcha",
+      "lat": 42.50337,
+      "lng": 24.32155
+    },
+    {
+      "ekatte": "70648",
+      "nameBg": "Сърница",
+      "nameEn": "Sarnitsa",
+      "region": "PAZ",
+      "municipalityBg": "Сърница",
+      "slug": "sarnitsa",
+      "lat": 41.73835,
+      "lng": 24.02292
+    },
+    {
+      "ekatte": "00702",
+      "nameBg": "Асеновград",
+      "nameEn": "Asenovgrad",
+      "region": "PDV",
+      "municipalityBg": "Асеновград",
+      "slug": "asenovgrad",
+      "lat": 42.00819,
+      "lng": 24.8773
+    },
+    {
+      "ekatte": "02720",
+      "nameBg": "Баня",
+      "nameEn": "Banya",
+      "region": "PDV",
+      "municipalityBg": "Карлово",
+      "slug": "banya",
+      "lat": 42.54533,
+      "lng": 24.83036
+    },
+    {
+      "ekatte": "06361",
+      "nameBg": "Брезово",
+      "nameEn": "Brezovo",
+      "region": "PDV",
+      "municipalityBg": "Брезово",
+      "slug": "brezovo",
+      "lat": 42.34877,
+      "lng": 25.07677
+    },
+    {
+      "ekatte": "35496",
+      "nameBg": "Калофер",
+      "nameEn": "Kalofer",
+      "region": "PDV",
+      "municipalityBg": "Карлово",
+      "slug": "kalofer",
+      "lat": 42.61116,
+      "lng": 24.97485
+    },
+    {
+      "ekatte": "36498",
+      "nameBg": "Карлово",
+      "nameEn": "Karlovo",
+      "region": "PDV",
+      "municipalityBg": "Карлово",
+      "slug": "karlovo",
+      "lat": 42.64203,
+      "lng": 24.80821
+    },
+    {
+      "ekatte": "37277",
+      "nameBg": "Клисура",
+      "nameEn": "Klisura",
+      "region": "PDV",
+      "municipalityBg": "Карлово",
+      "slug": "klisura",
+      "lat": 42.69152,
+      "lng": 24.44976
+    },
+    {
+      "ekatte": "39921",
+      "nameBg": "Кричим",
+      "nameEn": "Krichim",
+      "region": "PDV",
+      "municipalityBg": "Кричим",
+      "slug": "krichim",
+      "lat": 42.04261,
+      "lng": 24.46459
+    },
+    {
+      "ekatte": "40467",
+      "nameBg": "Куклен",
+      "nameEn": "Kuklen",
+      "region": "PDV",
+      "municipalityBg": "Куклен",
+      "slug": "kuklen",
+      "lat": 42.0343,
+      "lng": 24.78781
+    },
+    {
+      "ekatte": "44478",
+      "nameBg": "Лъки",
+      "nameEn": "Laki",
+      "region": "PDV",
+      "municipalityBg": "Лъки",
+      "slug": "laki",
+      "lat": 41.83264,
+      "lng": 24.83149
+    },
+    {
+      "ekatte": "55909",
+      "nameBg": "Перущица",
+      "nameEn": "Perushtitsa",
+      "region": "PDV",
+      "municipalityBg": "Перущица",
+      "slug": "perushtitsa",
+      "lat": 42.0563,
+      "lng": 24.54142
+    },
+    {
+      "ekatte": "56784",
+      "nameBg": "Пловдив",
+      "nameEn": "Plovdiv",
+      "region": "PDV",
+      "municipalityBg": "Пловдив",
+      "slug": "plovdiv",
+      "lat": 42.14209,
+      "lng": 24.74145
+    },
+    {
+      "ekatte": "59080",
+      "nameBg": "Първомай",
+      "nameEn": "Parvomay",
+      "region": "PDV",
+      "municipalityBg": "Първомай",
+      "slug": "parvomay",
+      "lat": 42.0956,
+      "lng": 25.21886
+    },
+    {
+      "ekatte": "62075",
+      "nameBg": "Раковски",
+      "nameEn": "Rakovski",
+      "region": "PDV",
+      "municipalityBg": "Раковски",
+      "slug": "rakovski",
+      "lat": 42.28839,
+      "lng": 24.96548
+    },
+    {
+      "ekatte": "65139",
+      "nameBg": "Садово",
+      "nameEn": "Sadovo",
+      "region": "PDV",
+      "municipalityBg": "Садово",
+      "slug": "sadovo",
+      "lat": 42.13038,
+      "lng": 24.93851
+    },
+    {
+      "ekatte": "68080",
+      "nameBg": "Сопот",
+      "nameEn": "Sopot",
+      "region": "PDV",
+      "municipalityBg": "Сопот",
+      "slug": "sopot",
+      "lat": 42.65391,
+      "lng": 24.75502
+    },
+    {
+      "ekatte": "51980",
+      "nameBg": "Стамболийски",
+      "nameEn": "Stamboliyski",
+      "region": "PDV",
+      "municipalityBg": "Стамболийски",
+      "slug": "stamboliyski",
+      "lat": 42.13324,
+      "lng": 24.53792
+    },
+    {
+      "ekatte": "70528",
+      "nameBg": "Съединение",
+      "nameEn": "Saedinenie",
+      "region": "PDV",
+      "municipalityBg": "Съединение",
+      "slug": "saedinenie",
+      "lat": 42.27458,
+      "lng": 24.54651
+    },
+    {
+      "ekatte": "77270",
+      "nameBg": "Хисаря",
+      "nameEn": "Hisarya",
+      "region": "PDV",
+      "municipalityBg": "Хисаря",
+      "slug": "hisarya",
+      "lat": 42.50247,
+      "lng": 24.70327
+    },
+    {
+      "ekatte": "72223",
+      "nameBg": "Батановци",
+      "nameEn": "Batanovtsi",
+      "region": "PER",
+      "municipalityBg": "Перник",
+      "slug": "batanovtsi",
+      "lat": 42.60064,
+      "lng": 22.95525
+    },
+    {
+      "ekatte": "06286",
+      "nameBg": "Брезник",
+      "nameEn": "Breznik",
+      "region": "PER",
+      "municipalityBg": "Брезник",
+      "slug": "breznik",
+      "lat": 42.73873,
+      "lng": 22.91067
+    },
+    {
+      "ekatte": "30778",
+      "nameBg": "Земен",
+      "nameEn": "Zemen",
+      "region": "PER",
+      "municipalityBg": "Земен",
+      "slug": "zemen",
+      "lat": 42.47782,
+      "lng": 22.74724
+    },
+    {
+      "ekatte": "55871",
+      "nameBg": "Перник",
+      "nameEn": "Pernik",
+      "region": "PER",
+      "municipalityBg": "Перник",
+      "slug": "pernik",
+      "lat": 42.59983,
+      "lng": 23.03081
+    },
+    {
+      "ekatte": "61577",
+      "nameBg": "Радомир",
+      "nameEn": "Radomir",
+      "region": "PER",
+      "municipalityBg": "Радомир",
+      "slug": "radomir",
+      "lat": 42.54572,
+      "lng": 22.96229
+    },
+    {
+      "ekatte": "73273",
+      "nameBg": "Трън",
+      "nameEn": "Tran",
+      "region": "PER",
+      "municipalityBg": "Трън",
+      "slug": "tran",
+      "lat": 42.83648,
+      "lng": 22.65099
+    },
+    {
+      "ekatte": "03366",
+      "nameBg": "Белене",
+      "nameEn": "Belene",
+      "region": "PVN",
+      "municipalityBg": "Белене",
+      "slug": "belene",
+      "lat": 43.64404,
+      "lng": 25.12536
+    },
+    {
+      "ekatte": "18099",
+      "nameBg": "Гулянци",
+      "nameEn": "Gulyantsi",
+      "region": "PVN",
+      "municipalityBg": "Гулянци",
+      "slug": "gulyantsi",
+      "lat": 43.63909,
+      "lng": 24.69202
+    },
+    {
+      "ekatte": "22215",
+      "nameBg": "Долна Митрополия",
+      "nameEn": "Dolna Mitropolia",
+      "region": "PVN",
+      "municipalityBg": "Долна Митрополия",
+      "slug": "dolna-mitropolia",
+      "lat": 43.46811,
+      "lng": 24.52006
+    },
+    {
+      "ekatte": "22407",
+      "nameBg": "Долни Дъбник",
+      "nameEn": "Dolni Dabnik",
+      "region": "PVN",
+      "municipalityBg": "Долни Дъбник",
+      "slug": "dolni-dabnik",
+      "lat": 43.40895,
+      "lng": 24.44024
+    },
+    {
+      "ekatte": "55782",
+      "nameBg": "Искър",
+      "nameEn": "Iskar",
+      "region": "PVN",
+      "municipalityBg": "Искър",
+      "slug": "iskar",
+      "lat": 43.45849,
+      "lng": 24.25832
+    },
+    {
+      "ekatte": "37376",
+      "nameBg": "Кнежа",
+      "nameEn": "Knezha",
+      "region": "PVN",
+      "municipalityBg": "Кнежа",
+      "slug": "knezha",
+      "lat": 43.49307,
+      "lng": 24.08062
+    },
+    {
+      "ekatte": "37863",
+      "nameBg": "Койнаре",
+      "nameEn": "Koynare",
+      "region": "PVN",
+      "municipalityBg": "Червен бряг",
+      "slug": "koynare",
+      "lat": 43.3557,
+      "lng": 24.14358
+    },
+    {
+      "ekatte": "43236",
+      "nameBg": "Левски",
+      "nameEn": "Levski",
+      "region": "PVN",
+      "municipalityBg": "Левски",
+      "slug": "levski",
+      "lat": 43.35921,
+      "lng": 25.13579
+    },
+    {
+      "ekatte": "51723",
+      "nameBg": "Никопол",
+      "nameEn": "Nikopol",
+      "region": "PVN",
+      "municipalityBg": "Никопол",
+      "slug": "nikopol",
+      "lat": 43.69857,
+      "lng": 24.89241
+    },
+    {
+      "ekatte": "56722",
+      "nameBg": "Плевен",
+      "nameEn": "Pleven",
+      "region": "PVN",
+      "municipalityBg": "Плевен",
+      "slug": "pleven",
+      "lat": 43.41319,
+      "lng": 24.61692
+    },
+    {
+      "ekatte": "57772",
+      "nameBg": "Пордим",
+      "nameEn": "Pordim",
+      "region": "PVN",
+      "municipalityBg": "Пордим",
+      "slug": "pordim",
+      "lat": 43.37815,
+      "lng": 24.84759
+    },
+    {
+      "ekatte": "67088",
+      "nameBg": "Славяново",
+      "nameEn": "Slavyanovo",
+      "region": "PVN",
+      "municipalityBg": "Плевен",
+      "slug": "slavyanovo",
+      "lat": 43.46519,
+      "lng": 24.8722
+    },
+    {
+      "ekatte": "73359",
+      "nameBg": "Тръстеник",
+      "nameEn": "Trastenik",
+      "region": "PVN",
+      "municipalityBg": "Долна Митрополия",
+      "slug": "trastenik",
+      "lat": 43.52065,
+      "lng": 24.47161
+    },
+    {
+      "ekatte": "80501",
+      "nameBg": "Червен бряг",
+      "nameEn": "Cherven bryag",
+      "region": "PVN",
+      "municipalityBg": "Червен бряг",
+      "slug": "cherven-bryag",
+      "lat": 43.27365,
+      "lng": 24.09165
+    },
+    {
+      "ekatte": "30065",
+      "nameBg": "Завет",
+      "nameEn": "Zavet",
+      "region": "RAZ",
+      "municipalityBg": "Завет",
+      "slug": "zavet",
+      "lat": 43.75906,
+      "lng": 26.67509
+    },
+    {
+      "ekatte": "32874",
+      "nameBg": "Исперих",
+      "nameEn": "Isperih",
+      "region": "RAZ",
+      "municipalityBg": "Исперих",
+      "slug": "isperih",
+      "lat": 43.72038,
+      "lng": 26.82811
+    },
+    {
+      "ekatte": "40422",
+      "nameBg": "Кубрат",
+      "nameEn": "Kubrat",
+      "region": "RAZ",
+      "municipalityBg": "Кубрат",
+      "slug": "kubrat",
+      "lat": 43.79649,
+      "lng": 26.50006
+    },
+    {
+      "ekatte": "44166",
+      "nameBg": "Лозница",
+      "nameEn": "Loznitsa",
+      "region": "RAZ",
+      "municipalityBg": "Лозница",
+      "slug": "loznitsa",
+      "lat": 43.37148,
+      "lng": 26.59873
+    },
+    {
+      "ekatte": "61710",
+      "nameBg": "Разград",
+      "nameEn": "Razgrad",
+      "region": "RAZ",
+      "municipalityBg": "Разград",
+      "slug": "razgrad",
+      "lat": 43.5409,
+      "lng": 26.52882
+    },
+    {
+      "ekatte": "77308",
+      "nameBg": "Цар Калоян",
+      "nameEn": "Tsar Kaloyan",
+      "region": "RAZ",
+      "municipalityBg": "Цар Калоян",
+      "slug": "tsar-kaloyan",
+      "lat": 43.60708,
+      "lng": 26.23902
+    },
+    {
+      "ekatte": "05611",
+      "nameBg": "Борово",
+      "nameEn": "Borovo",
+      "region": "RSE",
+      "municipalityBg": "Борово",
+      "slug": "borovo",
+      "lat": 43.49069,
+      "lng": 25.81147
+    },
+    {
+      "ekatte": "07603",
+      "nameBg": "Бяла",
+      "nameEn": "Byala",
+      "region": "RSE",
+      "municipalityBg": "Бяла",
+      "slug": "byala-ruse",
+      "lat": 43.46024,
+      "lng": 25.73847
+    },
+    {
+      "ekatte": "10803",
+      "nameBg": "Ветово",
+      "nameEn": "Vetovo",
+      "region": "RSE",
+      "municipalityBg": "Ветово",
+      "slug": "vetovo",
+      "lat": 43.70398,
+      "lng": 26.26439
+    },
+    {
+      "ekatte": "15151",
+      "nameBg": "Глоджево",
+      "nameEn": "Glodzhevo",
+      "region": "RSE",
+      "municipalityBg": "Ветово",
+      "slug": "glodzhevo",
+      "lat": 43.73295,
+      "lng": 26.38783
+    },
+    {
+      "ekatte": "20184",
+      "nameBg": "Две могили",
+      "nameEn": "Dve mogili",
+      "region": "RSE",
+      "municipalityBg": "Две могили",
+      "slug": "dve-mogili",
+      "lat": 43.59361,
+      "lng": 25.87496
+    },
+    {
+      "ekatte": "47336",
+      "nameBg": "Мартен",
+      "nameEn": "Marten",
+      "region": "RSE",
+      "municipalityBg": "Русе",
+      "slug": "marten",
+      "lat": 43.92035,
+      "lng": 26.08481
+    },
+    {
+      "ekatte": "63427",
+      "nameBg": "Русе",
+      "nameEn": "Ruse",
+      "region": "RSE",
+      "municipalityBg": "Русе",
+      "slug": "ruse",
+      "lat": 43.84453,
+      "lng": 25.95391
+    },
+    {
+      "ekatte": "66229",
+      "nameBg": "Сеново",
+      "nameEn": "Senovo",
+      "region": "RSE",
+      "municipalityBg": "Ветово",
+      "slug": "senovo",
+      "lat": 43.64802,
+      "lng": 26.36155
+    },
+    {
+      "ekatte": "67444",
+      "nameBg": "Сливо поле",
+      "nameEn": "Slivo pole",
+      "region": "RSE",
+      "municipalityBg": "Сливо поле",
+      "slug": "slivo-pole",
+      "lat": 43.94217,
+      "lng": 26.20487
+    },
+    {
+      "ekatte": "05027",
+      "nameBg": "Божурище",
+      "nameEn": "Bozhurishte",
+      "region": "SFO",
+      "municipalityBg": "Божурище",
+      "slug": "bozhurishte",
+      "lat": 42.76272,
+      "lng": 23.19885
+    },
+    {
+      "ekatte": "05815",
+      "nameBg": "Ботевград",
+      "nameEn": "Botevgrad",
+      "region": "SFO",
+      "municipalityBg": "Ботевград",
+      "slug": "botevgrad",
+      "lat": 42.90728,
+      "lng": 23.79366
+    },
+    {
+      "ekatte": "15309",
+      "nameBg": "Годеч",
+      "nameEn": "Godech",
+      "region": "SFO",
+      "municipalityBg": "Годеч",
+      "slug": "godech",
+      "lat": 43.01454,
+      "lng": 23.04637
+    },
+    {
+      "ekatte": "22006",
+      "nameBg": "Долна баня",
+      "nameEn": "Dolna banya",
+      "region": "SFO",
+      "municipalityBg": "Долна баня",
+      "slug": "dolna-banya",
+      "lat": 42.31111,
+      "lng": 23.76021
+    },
+    {
+      "ekatte": "23409",
+      "nameBg": "Драгоман",
+      "nameEn": "Dragoman",
+      "region": "SFO",
+      "municipalityBg": "Драгоман",
+      "slug": "dragoman",
+      "lat": 42.92171,
+      "lng": 22.92966
+    },
+    {
+      "ekatte": "27303",
+      "nameBg": "Елин Пелин",
+      "nameEn": "Elin Pelin",
+      "region": "SFO",
+      "municipalityBg": "Елин Пелин",
+      "slug": "elin-pelin",
+      "lat": 42.66925,
+      "lng": 23.60213
+    },
+    {
+      "ekatte": "27632",
+      "nameBg": "Етрополе",
+      "nameEn": "Etropole",
+      "region": "SFO",
+      "municipalityBg": "Етрополе",
+      "slug": "etropole",
+      "lat": 42.8288,
+      "lng": 23.99238
+    },
+    {
+      "ekatte": "31044",
+      "nameBg": "Златица",
+      "nameEn": "Zlatitsa",
+      "region": "SFO",
+      "municipalityBg": "Златица",
+      "slug": "zlatitsa",
+      "lat": 42.71344,
+      "lng": 24.13909
+    },
+    {
+      "ekatte": "32901",
+      "nameBg": "Ихтиман",
+      "nameEn": "Ihtiman",
+      "region": "SFO",
+      "municipalityBg": "Ихтиман",
+      "slug": "ihtiman",
+      "lat": 42.44,
+      "lng": 23.815
+    },
+    {
+      "ekatte": "38558",
+      "nameBg": "Копривщица",
+      "nameEn": "Koprivshtitsa",
+      "region": "SFO",
+      "municipalityBg": "Копривщица",
+      "slug": "koprivshtitsa",
+      "lat": 42.64015,
+      "lng": 24.3583
+    },
+    {
+      "ekatte": "38902",
+      "nameBg": "Костенец",
+      "nameEn": "Kostenets",
+      "region": "SFO",
+      "municipalityBg": "Костенец",
+      "slug": "kostenets",
+      "lat": 42.31022,
+      "lng": 23.85809
+    },
+    {
+      "ekatte": "38978",
+      "nameBg": "Костинброд",
+      "nameEn": "Kostinbrod",
+      "region": "SFO",
+      "municipalityBg": "Костинброд",
+      "slug": "kostinbrod",
+      "lat": 42.81157,
+      "lng": 23.2159
+    },
+    {
+      "ekatte": "50245",
+      "nameBg": "Момин проход",
+      "nameEn": "Momin prohod",
+      "region": "SFO",
+      "municipalityBg": "Костенец",
+      "slug": "momin-prohod",
+      "lat": 42.32777,
+      "lng": 23.87071
+    },
+    {
+      "ekatte": "56407",
+      "nameBg": "Пирдоп",
+      "nameEn": "Pirdop",
+      "region": "SFO",
+      "municipalityBg": "Пирдоп",
+      "slug": "pirdop",
+      "lat": 42.70108,
+      "lng": 24.18571
+    },
+    {
+      "ekatte": "58030",
+      "nameBg": "Правец",
+      "nameEn": "Pravets",
+      "region": "SFO",
+      "municipalityBg": "Правец",
+      "slug": "pravets",
+      "lat": 42.89401,
+      "lng": 23.91891
+    },
+    {
+      "ekatte": "65231",
+      "nameBg": "Самоков",
+      "nameEn": "Samokov",
+      "region": "SFO",
+      "municipalityBg": "Самоков",
+      "slug": "samokov",
+      "lat": 42.33714,
+      "lng": 23.55541
+    },
+    {
+      "ekatte": "65869",
+      "nameBg": "Своге",
+      "nameEn": "Svoge",
+      "region": "SFO",
+      "municipalityBg": "Своге",
+      "slug": "svoge",
+      "lat": 42.95984,
+      "lng": 23.35268
+    },
+    {
+      "ekatte": "67372",
+      "nameBg": "Сливница",
+      "nameEn": "Slivnitsa",
+      "region": "SFO",
+      "municipalityBg": "Сливница",
+      "slug": "slivnitsa",
+      "lat": 42.85154,
+      "lng": 23.03831
+    },
+    {
+      "ekatte": "58222",
+      "nameBg": "Велики Преслав",
+      "nameEn": "Veliki Preslav",
+      "region": "SHU",
+      "municipalityBg": "Велики Преслав",
+      "slug": "veliki-preslav",
+      "lat": 43.16051,
+      "lng": 26.81198
+    },
+    {
+      "ekatte": "12766",
+      "nameBg": "Върбица",
+      "nameEn": "Varbitsa",
+      "region": "SHU",
+      "municipalityBg": "Върбица",
+      "slug": "varbitsa",
+      "lat": 42.99172,
+      "lng": 26.66905
+    },
+    {
+      "ekatte": "36079",
+      "nameBg": "Каолиново",
+      "nameEn": "Kaolinovo",
+      "region": "SHU",
+      "municipalityBg": "Каолиново",
+      "slug": "kaolinovo",
+      "lat": 43.61698,
+      "lng": 27.0923
+    },
+    {
+      "ekatte": "36587",
+      "nameBg": "Каспичан",
+      "nameEn": "Kaspichan",
+      "region": "SHU",
+      "municipalityBg": "Каспичан",
+      "slug": "kaspichan",
+      "lat": 43.31517,
+      "lng": 27.16095
+    },
+    {
+      "ekatte": "52009",
+      "nameBg": "Нови пазар",
+      "nameEn": "Novi pazar",
+      "region": "SHU",
+      "municipalityBg": "Нови пазар",
+      "slug": "novi-pazar",
+      "lat": 43.34756,
+      "lng": 27.19808
+    },
+    {
+      "ekatte": "56770",
+      "nameBg": "Плиска",
+      "nameEn": "Pliska",
+      "region": "SHU",
+      "municipalityBg": "Каспичан",
+      "slug": "pliska",
+      "lat": 43.36202,
+      "lng": 27.12541
+    },
+    {
+      "ekatte": "67708",
+      "nameBg": "Смядово",
+      "nameEn": "Smyadovo",
+      "region": "SHU",
+      "municipalityBg": "Смядово",
+      "slug": "smyadovo",
+      "lat": 43.06422,
+      "lng": 27.0176
+    },
+    {
+      "ekatte": "83510",
+      "nameBg": "Шумен",
+      "nameEn": "Shumen",
+      "region": "SHU",
+      "municipalityBg": "Шумен",
+      "slug": "shumen",
+      "lat": 43.27459,
+      "lng": 26.93486
+    },
+    {
+      "ekatte": "00415",
+      "nameBg": "Алфатар",
+      "nameEn": "Alfatar",
+      "region": "SLS",
+      "municipalityBg": "Алфатар",
+      "slug": "alfatar",
+      "lat": 43.94666,
+      "lng": 27.29111
+    },
+    {
+      "ekatte": "15031",
+      "nameBg": "Главиница",
+      "nameEn": "Glavinitsa",
+      "region": "SLS",
+      "municipalityBg": "Главиница",
+      "slug": "glavinitsa",
+      "lat": 43.91165,
+      "lng": 26.83451
+    },
+    {
+      "ekatte": "24030",
+      "nameBg": "Дулово",
+      "nameEn": "Dulovo",
+      "region": "SLS",
+      "municipalityBg": "Дулово",
+      "slug": "dulovo",
+      "lat": 43.82295,
+      "lng": 27.14123
+    },
+    {
+      "ekatte": "66425",
+      "nameBg": "Силистра",
+      "nameEn": "Silistra",
+      "region": "SLS",
+      "municipalityBg": "Силистра",
+      "slug": "silistra",
+      "lat": 44.10924,
+      "lng": 27.26538
+    },
+    {
+      "ekatte": "73496",
+      "nameBg": "Тутракан",
+      "nameEn": "Tutrakan",
+      "region": "SLS",
+      "municipalityBg": "Тутракан",
+      "slug": "tutrakan",
+      "lat": 44.039,
+      "lng": 26.61939
+    },
+    {
+      "ekatte": "36779",
+      "nameBg": "Кермен",
+      "nameEn": "Kermen",
+      "region": "SLV",
+      "municipalityBg": "Сливен",
+      "slug": "kermen",
+      "lat": 42.50029,
+      "lng": 26.25895
+    },
+    {
+      "ekatte": "39030",
+      "nameBg": "Котел",
+      "nameEn": "Kotel",
+      "region": "SLV",
+      "municipalityBg": "Котел",
+      "slug": "kotel",
+      "lat": 42.88628,
+      "lng": 26.44996
+    },
+    {
+      "ekatte": "51809",
+      "nameBg": "Нова Загора",
+      "nameEn": "Nova Zagora",
+      "region": "SLV",
+      "municipalityBg": "Нова Загора",
+      "slug": "nova-zagora",
+      "lat": 42.48601,
+      "lng": 26.01599
+    },
+    {
+      "ekatte": "67338",
+      "nameBg": "Сливен",
+      "nameEn": "Sliven",
+      "region": "SLV",
+      "municipalityBg": "Сливен",
+      "slug": "sliven",
+      "lat": 42.67815,
+      "lng": 26.32596
+    },
+    {
+      "ekatte": "72165",
+      "nameBg": "Твърдица",
+      "nameEn": "Tvarditsa",
+      "region": "SLV",
+      "municipalityBg": "Твърдица",
+      "slug": "tvarditsa",
+      "lat": 42.70175,
+      "lng": 25.89725
+    },
+    {
+      "ekatte": "15944",
+      "nameBg": "Шивачево",
+      "nameEn": "Shivachevo",
+      "region": "SLV",
+      "municipalityBg": "Твърдица",
+      "slug": "shivachevo",
+      "lat": 42.68649,
+      "lng": 26.02843
+    },
+    {
+      "ekatte": "20465",
+      "nameBg": "Девин",
+      "nameEn": "Devin",
+      "region": "SML",
+      "municipalityBg": "Девин",
+      "slug": "devin",
+      "lat": 41.74316,
+      "lng": 24.39673
+    },
+    {
+      "ekatte": "23025",
+      "nameBg": "Доспат",
+      "nameEn": "Dospat",
+      "region": "SML",
+      "municipalityBg": "Доспат",
+      "slug": "dospat",
+      "lat": 41.64579,
+      "lng": 24.16054
+    },
+    {
+      "ekatte": "31111",
+      "nameBg": "Златоград",
+      "nameEn": "Zlatograd",
+      "region": "SML",
+      "municipalityBg": "Златоград",
+      "slug": "zlatograd",
+      "lat": 41.38048,
+      "lng": 25.09471
+    },
+    {
+      "ekatte": "46045",
+      "nameBg": "Мадан",
+      "nameEn": "Madan",
+      "region": "SML",
+      "municipalityBg": "Мадан",
+      "slug": "madan",
+      "lat": 41.49919,
+      "lng": 24.9397
+    },
+    {
+      "ekatte": "51319",
+      "nameBg": "Неделино",
+      "nameEn": "Nedelino",
+      "region": "SML",
+      "municipalityBg": "Неделино",
+      "slug": "nedelino",
+      "lat": 41.45975,
+      "lng": 25.07695
+    },
+    {
+      "ekatte": "63207",
+      "nameBg": "Рудозем",
+      "nameEn": "Rudozem",
+      "region": "SML",
+      "municipalityBg": "Рудозем",
+      "slug": "rudozem",
+      "lat": 41.48924,
+      "lng": 24.84535
+    },
+    {
+      "ekatte": "67653",
+      "nameBg": "Смолян",
+      "nameEn": "Smolyan",
+      "region": "SML",
+      "municipalityBg": "Смолян",
+      "slug": "smolyan",
+      "lat": 41.57528,
+      "lng": 24.71278
+    },
+    {
+      "ekatte": "80371",
+      "nameBg": "Чепеларе",
+      "nameEn": "Chepelare",
+      "region": "SML",
+      "municipalityBg": "Чепеларе",
+      "slug": "chepelare",
+      "lat": 41.7232,
+      "lng": 24.68532
+    },
+    {
+      "ekatte": "02659",
+      "nameBg": "Банкя",
+      "nameEn": "Bankya",
+      "region": "SOF",
+      "municipalityBg": "Столична",
+      "slug": "bankya",
+      "lat": 42.70695,
+      "lng": 23.14724
+    },
+    {
+      "ekatte": "07140",
+      "nameBg": "Бухово",
+      "nameEn": "Buhovo",
+      "region": "SOF",
+      "municipalityBg": "Столична",
+      "slug": "buhovo",
+      "lat": 42.76375,
+      "lng": 23.56579
+    },
+    {
+      "ekatte": "00357",
+      "nameBg": "Нови Искър",
+      "nameEn": "Novi Iskar",
+      "region": "SOF",
+      "municipalityBg": "Столична",
+      "slug": "novi-iskar",
+      "lat": 42.82257,
+      "lng": 23.35376
+    },
+    {
+      "ekatte": "68134",
+      "nameBg": "София",
+      "nameEn": "Sofia",
+      "region": "SOF",
+      "municipalityBg": "Столична",
+      "slug": "sofia",
+      "lat": 42.69789,
+      "lng": 23.32173
+    },
+    {
+      "ekatte": "18157",
+      "nameBg": "Гурково",
+      "nameEn": "Gurkovo",
+      "region": "SZR",
+      "municipalityBg": "Гурково",
+      "slug": "gurkovo",
+      "lat": 42.65739,
+      "lng": 25.79572
+    },
+    {
+      "ekatte": "18280",
+      "nameBg": "Гълъбово",
+      "nameEn": "Galabovo",
+      "region": "SZR",
+      "municipalityBg": "Гълъбово",
+      "slug": "galabovo",
+      "lat": 42.14288,
+      "lng": 25.87524
+    },
+    {
+      "ekatte": "35167",
+      "nameBg": "Казанлък",
+      "nameEn": "Kazanlak",
+      "region": "SZR",
+      "municipalityBg": "Казанлък",
+      "slug": "kazanlak",
+      "lat": 42.61875,
+      "lng": 25.39324
+    },
+    {
+      "ekatte": "40292",
+      "nameBg": "Крън",
+      "nameEn": "Kran",
+      "region": "SZR",
+      "municipalityBg": "Казанлък",
+      "slug": "kran",
+      "lat": 42.66607,
+      "lng": 25.38012
+    },
+    {
+      "ekatte": "49494",
+      "nameBg": "Мъглиж",
+      "nameEn": "Maglizh",
+      "region": "SZR",
+      "municipalityBg": "Мъглиж",
+      "slug": "maglizh",
+      "lat": 42.60678,
+      "lng": 25.54752
+    },
+    {
+      "ekatte": "51648",
+      "nameBg": "Николаево",
+      "nameEn": "Nikolaevo",
+      "region": "SZR",
+      "municipalityBg": "Николаево",
+      "slug": "nikolaevo",
+      "lat": 42.62956,
+      "lng": 25.78885
+    },
+    {
+      "ekatte": "55021",
+      "nameBg": "Павел баня",
+      "nameEn": "Pavel banya",
+      "region": "SZR",
+      "municipalityBg": "Павел баня",
+      "slug": "pavel-banya",
+      "lat": 42.59498,
+      "lng": 25.20954
+    },
+    {
+      "ekatte": "61460",
+      "nameBg": "Раднево",
+      "nameEn": "Radnevo",
+      "region": "SZR",
+      "municipalityBg": "Раднево",
+      "slug": "radnevo",
+      "lat": 42.29146,
+      "lng": 25.93676
+    },
+    {
+      "ekatte": "68850",
+      "nameBg": "Стара Загора",
+      "nameEn": "Stara Zagora",
+      "region": "SZR",
+      "municipalityBg": "Стара Загора",
+      "slug": "stara-zagora",
+      "lat": 42.42567,
+      "lng": 25.6346
+    },
+    {
+      "ekatte": "81414",
+      "nameBg": "Чирпан",
+      "nameEn": "Chirpan",
+      "region": "SZR",
+      "municipalityBg": "Чирпан",
+      "slug": "chirpan",
+      "lat": 42.19813,
+      "lng": 25.33043
+    },
+    {
+      "ekatte": "83199",
+      "nameBg": "Шипка",
+      "nameEn": "Shipka",
+      "region": "SZR",
+      "municipalityBg": "Казанлък",
+      "slug": "shipka",
+      "lat": 42.7127,
+      "lng": 25.33318
+    },
+    {
+      "ekatte": "00518",
+      "nameBg": "Антоново",
+      "nameEn": "Antonovo",
+      "region": "TGV",
+      "municipalityBg": "Антоново",
+      "slug": "antonovo",
+      "lat": 43.15004,
+      "lng": 26.15982
+    },
+    {
+      "ekatte": "53535",
+      "nameBg": "Омуртаг",
+      "nameEn": "Omurtag",
+      "region": "TGV",
+      "municipalityBg": "Омуртаг",
+      "slug": "omurtag",
+      "lat": 43.10685,
+      "lng": 26.41984
+    },
+    {
+      "ekatte": "53552",
+      "nameBg": "Опака",
+      "nameEn": "Opaka",
+      "region": "TGV",
+      "municipalityBg": "Опака",
+      "slug": "opaka",
+      "lat": 43.44739,
+      "lng": 26.17365
+    },
+    {
+      "ekatte": "57649",
+      "nameBg": "Попово",
+      "nameEn": "Popovo",
+      "region": "TGV",
+      "municipalityBg": "Попово",
+      "slug": "popovo",
+      "lat": 43.34957,
+      "lng": 26.22698
+    },
+    {
+      "ekatte": "73626",
+      "nameBg": "Търговище",
+      "nameEn": "Targovishte",
+      "region": "TGV",
+      "municipalityBg": "Търговище",
+      "slug": "targovishte",
+      "lat": 43.24145,
+      "lng": 26.57186
+    },
+    {
+      "ekatte": "00182",
+      "nameBg": "Аксаково",
+      "nameEn": "Aksakovo",
+      "region": "VAR",
+      "municipalityBg": "Аксаково",
+      "slug": "aksakovo",
+      "lat": 43.26077,
+      "lng": 27.81592
+    },
+    {
+      "ekatte": "03719",
+      "nameBg": "Белослав",
+      "nameEn": "Beloslav",
+      "region": "VAR",
+      "municipalityBg": "Белослав",
+      "slug": "beloslav",
+      "lat": 43.19371,
+      "lng": 27.70673
+    },
+    {
+      "ekatte": "07598",
+      "nameBg": "Бяла",
+      "nameEn": "Byala",
+      "region": "VAR",
+      "municipalityBg": "Бяла",
+      "slug": "byala-varna",
+      "lat": 42.87607,
+      "lng": 27.88509
+    },
+    {
+      "ekatte": "10135",
+      "nameBg": "Варна",
+      "nameEn": "Varna",
+      "region": "VAR",
+      "municipalityBg": "Варна",
+      "slug": "varna",
+      "lat": 43.21138,
+      "lng": 27.91108
+    },
+    {
+      "ekatte": "12574",
+      "nameBg": "Вълчи дол",
+      "nameEn": "Valchi dol",
+      "region": "VAR",
+      "municipalityBg": "Вълчи дол",
+      "slug": "valchi-dol",
+      "lat": 43.40311,
+      "lng": 27.5489
+    },
+    {
+      "ekatte": "20482",
+      "nameBg": "Девня",
+      "nameEn": "Devnya",
+      "region": "VAR",
+      "municipalityBg": "Девня",
+      "slug": "devnya",
+      "lat": 43.21803,
+      "lng": 27.55802
+    },
+    {
+      "ekatte": "21912",
+      "nameBg": "Долни чифлик",
+      "nameEn": "Dolni chiflik",
+      "region": "VAR",
+      "municipalityBg": "Долни чифлик",
+      "slug": "dolni-chiflik",
+      "lat": 42.99181,
+      "lng": 27.72129
+    },
+    {
+      "ekatte": "24565",
+      "nameBg": "Дългопол",
+      "nameEn": "Dalgopol",
+      "region": "VAR",
+      "municipalityBg": "Дългопол",
+      "slug": "dalgopol",
+      "lat": 43.04984,
+      "lng": 27.34625
+    },
+    {
+      "ekatte": "32278",
+      "nameBg": "Игнатиево",
+      "nameEn": "Ignatievo",
+      "region": "VAR",
+      "municipalityBg": "Аксаково",
+      "slug": "ignatievo",
+      "lat": 43.24833,
+      "lng": 27.77835
+    },
+    {
+      "ekatte": "58503",
+      "nameBg": "Провадия",
+      "nameEn": "Provadia",
+      "region": "VAR",
+      "municipalityBg": "Провадия",
+      "slug": "provadia",
+      "lat": 43.16936,
+      "lng": 27.44282
+    },
+    {
+      "ekatte": "70175",
+      "nameBg": "Суворово",
+      "nameEn": "Suvorovo",
+      "region": "VAR",
+      "municipalityBg": "Суворово",
+      "slug": "suvorovo",
+      "lat": 43.32832,
+      "lng": 27.59243
+    },
+    {
+      "ekatte": "03616",
+      "nameBg": "Белоградчик",
+      "nameEn": "Belogradchik",
+      "region": "VID",
+      "municipalityBg": "Белоградчик",
+      "slug": "belogradchik",
+      "lat": 43.6251,
+      "lng": 22.68659
+    },
+    {
+      "ekatte": "06224",
+      "nameBg": "Брегово",
+      "nameEn": "Bregovo",
+      "region": "VID",
+      "municipalityBg": "Брегово",
+      "slug": "bregovo",
+      "lat": 44.15128,
+      "lng": 22.63928
+    },
+    {
+      "ekatte": "10971",
+      "nameBg": "Видин",
+      "nameEn": "Vidin",
+      "region": "VID",
+      "municipalityBg": "Видин",
+      "slug": "vidin",
+      "lat": 43.98869,
+      "lng": 22.87406
+    },
+    {
+      "ekatte": "17645",
+      "nameBg": "Грамада",
+      "nameEn": "Gramada",
+      "region": "VID",
+      "municipalityBg": "Грамада",
+      "slug": "gramada",
+      "lat": 43.83479,
+      "lng": 22.66105
+    },
+    {
+      "ekatte": "21097",
+      "nameBg": "Димово",
+      "nameEn": "Dimovo",
+      "region": "VID",
+      "municipalityBg": "Димово",
+      "slug": "dimovo",
+      "lat": 43.74148,
+      "lng": 22.72668
+    },
+    {
+      "ekatte": "24061",
+      "nameBg": "Дунавци",
+      "nameEn": "Dunavtsi",
+      "region": "VID",
+      "municipalityBg": "Видин",
+      "slug": "dunavtsi",
+      "lat": 43.91031,
+      "lng": 22.81188
+    },
+    {
+      "ekatte": "40525",
+      "nameBg": "Кула",
+      "nameEn": "Kula",
+      "region": "VID",
+      "municipalityBg": "Кула",
+      "slug": "kula",
+      "lat": 43.88749,
+      "lng": 22.52134
+    },
+    {
+      "ekatte": "07702",
+      "nameBg": "Бяла Слатина",
+      "nameEn": "Byala Slatina",
+      "region": "VRC",
+      "municipalityBg": "Бяла Слатина",
+      "slug": "byala-slatina",
+      "lat": 43.46879,
+      "lng": 23.9454
+    },
+    {
+      "ekatte": "12259",
+      "nameBg": "Враца",
+      "nameEn": "Vratsa",
+      "region": "VRC",
+      "municipalityBg": "Враца",
+      "slug": "vratsa",
+      "lat": 43.21211,
+      "lng": 23.54441
+    },
+    {
+      "ekatte": "37798",
+      "nameBg": "Козлодуй",
+      "nameEn": "Kozloduy",
+      "region": "VRC",
+      "municipalityBg": "Козлодуй",
+      "slug": "kozloduy",
+      "lat": 43.77644,
+      "lng": 23.72938
+    },
+    {
+      "ekatte": "39846",
+      "nameBg": "Криводол",
+      "nameEn": "Krivodol",
+      "region": "VRC",
+      "municipalityBg": "Криводол",
+      "slug": "krivodol",
+      "lat": 43.37169,
+      "lng": 23.48129
+    },
+    {
+      "ekatte": "47714",
+      "nameBg": "Мездра",
+      "nameEn": "Mezdra",
+      "region": "VRC",
+      "municipalityBg": "Мездра",
+      "slug": "mezdra",
+      "lat": 43.14402,
+      "lng": 23.71311
+    },
+    {
+      "ekatte": "48043",
+      "nameBg": "Мизия",
+      "nameEn": "Mizia",
+      "region": "VRC",
+      "municipalityBg": "Мизия",
+      "slug": "mizia",
+      "lat": 43.69156,
+      "lng": 23.85468
+    },
+    {
+      "ekatte": "54020",
+      "nameBg": "Оряхово",
+      "nameEn": "Oryahovo",
+      "region": "VRC",
+      "municipalityBg": "Оряхово",
+      "slug": "oryahovo",
+      "lat": 43.73887,
+      "lng": 23.96118
+    },
+    {
+      "ekatte": "62997",
+      "nameBg": "Роман",
+      "nameEn": "Roman",
+      "region": "VRC",
+      "municipalityBg": "Роман",
+      "slug": "roman",
+      "lat": 43.14679,
+      "lng": 23.92628
+    },
+    {
+      "ekatte": "07716",
+      "nameBg": "Бяла черква",
+      "nameEn": "Byala cherkva",
+      "region": "VTR",
+      "municipalityBg": "Павликени",
+      "slug": "byala-cherkva",
+      "lat": 43.20507,
+      "lng": 25.31058
+    },
+    {
+      "ekatte": "10447",
+      "nameBg": "Велико Търново",
+      "nameEn": "Veliko Tarnovo",
+      "region": "VTR",
+      "municipalityBg": "Велико Търново",
+      "slug": "veliko-tarnovo",
+      "lat": 43.07865,
+      "lng": 25.62829
+    },
+    {
+      "ekatte": "16359",
+      "nameBg": "Горна Оряховица",
+      "nameEn": "Gorna Oryahovitsa",
+      "region": "VTR",
+      "municipalityBg": "Горна Оряховица",
+      "slug": "gorna-oryahovitsa",
+      "lat": 43.13039,
+      "lng": 25.70408
+    },
+    {
+      "ekatte": "20242",
+      "nameBg": "Дебелец",
+      "nameEn": "Debelets",
+      "region": "VTR",
+      "municipalityBg": "Велико Търново",
+      "slug": "debelets",
+      "lat": 43.04463,
+      "lng": 25.6247
+    },
+    {
+      "ekatte": "22232",
+      "nameBg": "Долна Оряховица",
+      "nameEn": "Dolna Oryahovitsa",
+      "region": "VTR",
+      "municipalityBg": "Горна Оряховица",
+      "slug": "dolna-oryahovitsa",
+      "lat": 43.15652,
+      "lng": 25.73915
+    },
+    {
+      "ekatte": "27190",
+      "nameBg": "Елена",
+      "nameEn": "Elena",
+      "region": "VTR",
+      "municipalityBg": "Елена",
+      "slug": "elena",
+      "lat": 42.92982,
+      "lng": 25.87869
+    },
+    {
+      "ekatte": "30962",
+      "nameBg": "Златарица",
+      "nameEn": "Zlataritsa",
+      "region": "VTR",
+      "municipalityBg": "Златарица",
+      "slug": "zlataritsa",
+      "lat": 43.05009,
+      "lng": 25.89222
+    },
+    {
+      "ekatte": "36837",
+      "nameBg": "Килифарево",
+      "nameEn": "Kilifarevo",
+      "region": "VTR",
+      "municipalityBg": "Велико Търново",
+      "slug": "kilifarevo",
+      "lat": 42.99428,
+      "lng": 25.62051
+    },
+    {
+      "ekatte": "44793",
+      "nameBg": "Лясковец",
+      "nameEn": "Lyaskovets",
+      "region": "VTR",
+      "municipalityBg": "Лясковец",
+      "slug": "lyaskovets",
+      "lat": 43.10807,
+      "lng": 25.71321
+    },
+    {
+      "ekatte": "55052",
+      "nameBg": "Павликени",
+      "nameEn": "Pavlikeni",
+      "region": "VTR",
+      "municipalityBg": "Павликени",
+      "slug": "pavlikeni",
+      "lat": 43.23753,
+      "lng": 25.30739
+    },
+    {
+      "ekatte": "57354",
+      "nameBg": "Полски Тръмбеш",
+      "nameEn": "Polski Trambesh",
+      "region": "VTR",
+      "municipalityBg": "Полски Тръмбеш",
+      "slug": "polski-trambesh",
+      "lat": 43.36759,
+      "lng": 25.63192
+    },
+    {
+      "ekatte": "65766",
+      "nameBg": "Свищов",
+      "nameEn": "Svishtov",
+      "region": "VTR",
+      "municipalityBg": "Свищов",
+      "slug": "svishtov",
+      "lat": 43.6113,
+      "lng": 25.3569
+    },
+    {
+      "ekatte": "69633",
+      "nameBg": "Стражица",
+      "nameEn": "Strazhitsa",
+      "region": "VTR",
+      "municipalityBg": "Стражица",
+      "slug": "strazhitsa",
+      "lat": 43.22535,
+      "lng": 25.95194
+    },
+    {
+      "ekatte": "70295",
+      "nameBg": "Сухиндол",
+      "nameEn": "Suhindol",
+      "region": "VTR",
+      "municipalityBg": "Сухиндол",
+      "slug": "suhindol",
+      "lat": 43.18688,
+      "lng": 25.17077
+    }
+  ]
+}
